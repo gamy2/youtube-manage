@@ -1,41 +1,41 @@
-# Editing Mohamed Gamal's Arabic tutorials
+# Editing tutorials for the selected channel
 
 ## Build the spoken cut
 
 Watch the opening and locate the strongest visible result, question, or failure in the footage. When it helps introduce the lesson, briefly show that moment up front and establish what the viewer will learn. Preserve the order of any actions the viewer must reproduce.
 
-Identify the track carrying the explanation. It can be camera audio, a separate voiceover, or narration embedded in a screen recording. Sync independent tracks on a shared cue before cutting. Use an existing transcript or local Whisper with Arabic transcription when available. Inspect uncertain words against the recording and code on screen. Word timings help place emphasis. Phrase timings and manual listening are sufficient for an ordinary cut.
+Identify the track carrying the explanation. It can be camera audio, a separate voiceover, or narration embedded in a screen recording. Sync independent tracks on a shared cue before cutting. Use an existing transcript or local Whisper with transcription in the spoken language when available. Inspect uncertain words against the recording and code on screen. Word timings help place emphasis. Phrase timings and manual listening are sufficient for an ordinary cut.
 
 Listen through repeated takes and choose the complete, accurate delivery. Use silence detection to find candidate trims. Audition the join with surrounding words, keep natural breaths, and retain pauses used for reading, watching a build finish, or answering a question. If shortening a long build, show its start and result and signal elapsed time when it matters.
 
 ## Give the viewer something to do
 
-Map each important explanation to an observable action or change. Use a question, a demonstration, and a reveal where the material supports them. An added question belongs in an on-screen prompt unless Mohamed recorded it. Keep the result out of view while the viewer is predicting it. Let the viewer inspect the answer before moving on.
+Map each important explanation to an observable action or change. Use a question, a demonstration, and a reveal where the material supports them. An added question belongs in an on-screen prompt unless the presenter recorded it. Keep the result out of view while the viewer is predicting it. Let the viewer inspect the answer before moving on.
 
 | Moment in the source | Edit to make |
 | --- | --- |
-| Mohamed introduces a tool or setting | Establish the full interface, then crop toward the real control on the word that identifies it. Keep the cursor, label, and consequence of the click visible. |
+| The presenter introduces a tool or setting | Establish the full interface, then crop toward the real control on the word that identifies it. Keep the cursor, label, and consequence of the click visible. |
 | The viewer can predict a result | Place a short prompt such as «تفتكر إيه اللي هيتغيّر؟» in empty space. Hold through a natural pause, show the actual run, then highlight the change. |
 | Two states look similar | Match their framing and cut from before to after, or compare labeled stills from the actual recording if both stay readable on mobile. |
 | The narration introduces an abstract idea | Continue the voice across a relevant screen insert or reveal a simple diagram one relationship at a time. With voiceover alone, build a labeled illustration and use supplied screenshots where available. |
 | A slide stays up for a long explanation | Start with the whole slide, isolate the phrase currently being explained, and return to the whole when context matters. For a cross-platform lesson, a small diagram can connect one codebase to its supported targets once the narration establishes that relationship. |
 | The speaker closes one section and opens another | Use a short chapter heading when it helps the viewer reorient. If the next line introduces the next scene, let its audio lead the picture. |
 
-Vary the pace with the task. Trim quickly through repeated setup, hold on a new command until it can be read, and time any punch-in to the word or action it emphasizes. Prefer Mohamed's footage and relevant inserts he has rights to use. Keep diagrams recognizable as illustrations. Show recorded output for claims about what happened in a particular run.
+Vary the pace with the task. Trim quickly through repeated setup, hold on a new command until it can be read, and time any punch-in to the word or action it emphasizes. Prefer the creator's footage and relevant inserts they have rights to use. Keep diagrams recognizable as illustrations. Show recorded output for claims about what happened in a particular run.
 
 ## Build visual explanations from the narration
 
-During the picture pass, mark the phrase introducing each step, example, relationship, or measured value. Choose the layout that makes it easiest to follow. Build original Arabic graphics using the channel palette. The supplied reference frames illustrate composition; their player controls, promotional copy and portraits belong to the source video.
+During the picture pass, mark the phrase introducing each step, example, relationship, or measured value. Choose the layout that makes it easiest to follow. Build original graphics in the target language using the channel palette. The supplied reference frames illustrate composition; their player controls, promotional copy and portraits belong to the source video.
 
-| What Mohamed is explaining | What to put on screen | When to change it |
+| What the presenter is explaining | What to put on screen | When to change it |
 | --- | --- | --- |
-| The route through a lesson | Use a right-aligned numbered roadmap on the selected brand background. Keep the Arabic step names short, with readable text and a brand accent marker for the current step. When camera footage is available, place Mohamed in a side window with space for his gestures. | Establish the route at the overview. Move the marker as he introduces each section, then give the actual demonstration the full frame. |
+| The route through a lesson | Use a numbered roadmap aligned with the audience's reading direction on the selected brand background. Keep the step names short, with readable text and a brand accent marker for the current step. When camera footage is available, place the presenter in a side window with space for their gestures. | Establish the route at the overview. Move the marker as they introduce each section, then give the actual demonstration the full frame. |
 | Several distinct reasons or concepts | Stack rounded cards with one descriptive heading each. Use a simple icon when it helps distinguish the concepts. A short label such as «السبب الأول» works when the narration actually enumerates reasons. | Reveal each card on its spoken cue. Keep earlier headings visible if viewers need to compare them. Split dense lists across shots before shrinking the text. |
 | A sequence of messages or events | Arrange compact event cards in the free space around the presenter. For a Flutter debugging example, use the actual console excerpt and its relevant line. For a hypothetical interaction, label it «مثال توضيحي». | Bring in each event as it is mentioned. Accumulate the cards only while their relationship matters, then clear them together. Check face, hands, captions and code remain visible. |
-| A measured comparison or trend | Use bars for comparable categories or a line for an ordered time series. Use actual values from the recording, supplied table or a cited source. Label metric, units and categories. Start magnitude bars at zero and use one scale for the comparison. | Establish labels before revealing values. Highlight the value Mohamed discusses in the brand accent color and hold the complete chart long enough to read. Verify plotted values and units against the source after export. |
-| How parts connect | Draw a labeled diagram. For a widget tree, reveal the actual parent first, then its child and the connecting line as Mohamed explains their relationship. | Build one relationship per spoken cue, then hold the complete diagram. When the explanation is qualitative and measurements are missing, use this layout without inventing numbers. |
+| A measured comparison or trend | Use bars for comparable categories or a line for an ordered time series. Use actual values from the recording, supplied table or a cited source. Label metric, units and categories. Start magnitude bars at zero and use one scale for the comparison. | Establish labels before revealing values. Highlight the value the presenter discusses in the brand accent color and hold the complete chart long enough to read. Verify plotted values and units against the source after export. |
+| How parts connect | Draw a labeled diagram. For a widget tree, reveal the actual parent first, then its child and the connecting line as the presenter explains their relationship. | Build one relationship per spoken cue, then hold the complete diagram. When the explanation is qualitative and measurements are missing, use this layout without inventing numbers. |
 
-With screen recording and voiceover alone, use the diagram full-screen or reserve the inset for the relevant app preview. For example, when Mohamed says «من نفس الكود بنشغّل التطبيق على أندرويد وiOS», show one codebase, branch to the two named platforms as each is spoken, then return to the recorded demo. Frame the branches as a concept diagram unless both runs are demonstrated.
+With screen recording and voiceover alone, use the diagram full-screen or reserve the inset for the relevant app preview. For example, when the presenter says «من نفس الكود بنشغّل التطبيق على أندرويد وiOS», show one codebase, branch to the two named platforms as each is spoken, then return to the recorded demo. Frame the branches as a concept diagram unless both runs are demonstrated.
 
 ## Animate the explanation
 
@@ -47,7 +47,7 @@ Review successive frames inside each new transition as well as the held composit
 
 ## Graphics and sound
 
-Use the palette in SKILL.md. For an emphasis callout, give one Arabic phrase or one code token room to breathe. Reveal it at the matching phrase, then clear it before the next action. Place it away from code, console output, and captions. Keep code tokens left-to-right in their own span or text layer. Check Arabic shaping, punctuation, and numeral order in a rendered frame at phone size. When captions are requested, transcribe the full spoken meaning and use emphasis graphics sparingly alongside them.
+Use the current channel's confirmed palette. For an emphasis callout, give one short phrase or one code token room to breathe. Reveal it at the matching phrase, then clear it before the next action. Place it away from code, console output, and captions. Keep code tokens left-to-right in their own span or text layer. Check script shaping, punctuation, and numeral order in a rendered frame at phone size. When captions are requested, transcribe the full spoken meaning and use emphasis graphics sparingly alongside them.
 
 Match dialogue levels between takes, audition noise treatment, and check peaks after mixing. Use licensed or supplied music when it fits the brief. Lower it while listening to quiet speech, especially technical terms. A subtle cue can mark a reveal. A clean voice-only mix also suits close reading or debugging.
 
@@ -59,4 +59,4 @@ Review the exported opening, a speech join, a cue and its reveal, and the ending
 
 ## Research basis
 
-Ali's course teaches assembling the spoken edit before introducing screen inserts, text and other visual material. His team's Adobe interview describes selecting or creating supporting footage and separate passes for graphics, sound, and review. The Arabic prompts, code-reading holds, and Flutter examples above adapt those techniques to Mohamed's channel. [Ali Abdaal's editing class](https://www.skillshare.com/en/classes/video-editing-with-final-cut-pro-x-from-beginner-to-youtuber/317873419) · [Adobe interview with Ali Abdaal and Suhail Idrees](https://blog.adobe.com/en/publish/2024/09/05/how-ai-helps-ali-abdaal-save-hours-every-week)
+Ali's course teaches assembling the spoken edit before introducing screen inserts, text and other visual material. His team's Adobe interview describes selecting or creating supporting footage and separate passes for graphics, sound, and review. The Arabic prompts, code-reading holds, and Flutter examples above adapt those techniques to tutorial editing. [Ali Abdaal's editing class](https://www.skillshare.com/en/classes/video-editing-with-final-cut-pro-x-from-beginner-to-youtuber/317873419) · [Adobe interview with Ali Abdaal and Suhail Idrees](https://blog.adobe.com/en/publish/2024/09/05/how-ai-helps-ali-abdaal-save-hours-every-week)
