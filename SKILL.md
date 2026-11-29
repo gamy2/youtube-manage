@@ -1,19 +1,23 @@
 ---
 name: youtube-manage
-description: Manage Mohamed Gamal's Arabic programming channel. Edit screen recordings and voiceovers, choose the next tutorial, research video topics, and analyze channel performance.
+description: Manage Mohamed Gamal's Arabic programming channel. Create interactive tutorial edits from screen recordings, talking head, or voiceover, choose the next tutorial, research video topics, and analyze channel performance.
 ---
 
 # YouTube Manage
 
 Create Arabic titles, narration, captions, and viewer-facing copy for Mohamed Gamal's programming channel. Match Mohamed's phrasing when a recording or transcript is available. Preserve the original spelling of commands, code, and interface labels. Ask for the channel URL or handle when identifying public uploads by name would be ambiguous.
 
-## Channel colors
+## Ask about branding before editing
 
-Use off-white (#F8F5ED), black (#000000), and gold (#D4AF37) as the default palette for thumbnails, title cards, captions, and overlays. Use black text on off-white for light layouts. Over busy footage, set off-white captions on a black backing. Use gold for a key word on black or an arrow pointing to the relevant control. Preserve the original interface colors in screen recordings.
+At the start of a video brief, use colors and logo already supplied or approved for this project. Ask once for any missing choices before designing scenes: “إيه ألوان الهوية اللي تحب نستخدمها؟ وعندك لوجو تحب يظهر في الفيديو؟ تقدر تبعت أسماء الألوان أو أكوادها، وترفق اللوجو أو تبعت مساره.” Ask only for what is missing. Accept defaults, no logo, or a partial answer and proceed.
+
+Apply the supplied colors to the rendered backgrounds, text, captions, diagrams and accents. With one brand color, use it for emphasis and choose readable neutral surfaces and text. If the creator gives no colors, use off-white (#F8F5ED), black (#000000) and gold (#D4AF37). Place the supplied logo in the video, for example on the opening or end card, preserving its colors, proportions and transparency. With no logo, omit the mark. Check the palette and any supplied logo in an exported frame.
+
+Preserve original interface colors in screen recordings.
 
 ## Video editing
 
-For a screen recording, line up the spoken explanation with the cursor action, keep commands readable, and show the result after each essential step. For a voiceover, use the selected narration take as the timeline and map each explanation to a demo, still, or graphic. When both are supplied, align each action to its corresponding phrase. Preview Arabic captions with embedded English terms for reading order.
+For tutorial edits, read [the editing guide](references/tutorial-editing.md). Use it to build the spoken cut, design questions and reveals around real footage, and implement screen inserts, Arabic callouts, and audio transitions. Match the density of effects to the creator's brief and the time a viewer needs to follow the lesson.
 
 Inspect supplied recordings, tracks, and transcripts. Establish the intended output from the brief (finished video, editable timeline, or cut list). For multiple takes, identify the strongest complete explanation. Preserve steps the viewer needs to reproduce the result. Keep source media intact and export to a new file.
 
