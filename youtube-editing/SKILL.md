@@ -33,11 +33,11 @@ Make every editorial transition smooth and keep its duration between 0.10 and 0.
 
 ## Video editing
 
-For tutorial edits, read [the editing guide](references/tutorial-editing.md). Use it to review pacing and visual comparisons before designing graphics, build the spoken cut, design questions and reveals around real footage, and implement screen inserts, localized callouts, and audio transitions. Match the density of effects to the creator's brief and the time a viewer needs to follow the lesson.
+For tutorial edits, read [the editing guide](references/tutorial-editing.md). Plan the viewer's path through the entire requested cut before designing graphics. Identify what they should understand by the end, where they can first see the problem or result, and what they can notice, predict, or verify as the lesson develops. Use the working timeline for this plan. Choose a treatment from the confirmed channel style when it helps the viewer follow that particular moment.
 
 Inspect supplied recordings, tracks, and transcripts. Establish the intended output from the brief (finished video, editable timeline, or cut list). For multiple takes, identify the strongest complete explanation. Preserve steps the viewer needs to reproduce the result. Keep source media intact and export to a new file.
 
-Use the preferred editor when accessible. For a finished export, an available local renderer such as FFmpeg can handle cuts, audio, and captions. Align cuts to speech and picture, preserve audio sync, and adjust framing for the requested format. Check captions against the recording, including mixed-language names and UI labels. Verify the export opens, has the expected streams and duration, and spot-check playback at the opening, an edit point, and the ending.
+Use the preferred editor when accessible. For a finished export, an available local renderer such as FFmpeg can handle cuts, audio, and captions. Align cuts to speech and picture, preserve audio sync, and adjust framing for the requested format. Check captions against the recording, including mixed-language names and UI labels. Verify streams and duration. Review the opening, middle, and ending against the viewer's path, including a real edit point and the evidence that resolves the opening promise.
 
 If a requested render or timeline is blocked, identify the missing input or tool. When footage or a timed transcript is available, supply a cut list with source filename, source in/out, edit decision, and any caption or overlay. Use descriptive cues when timestamps are unavailable.
 

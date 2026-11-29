@@ -8,7 +8,17 @@ Cut repeated speech as well as silence. Keep the clearest complete take. Shorten
 
 For a change over time, show the actual before and after in matching crops at the same scale. Label the states in the audience's language, for example «قبل» and «بعد», and highlight the changed detail. For two independent alternatives, label each by name and compare the same task or input where possible. Use side-by-side framing when both examples stay legible on a phone, or transition between them in the same position. Hold the comparison long enough to inspect the difference.
 
-Review the first 30 seconds at phone size. Check when viewers see what they will learn and whether they can read each title in one pass. Review longer static passages for new information and tighten repeated explanations.
+Review the first 30 seconds at phone size. Check when viewers see what they will learn and whether they can read each title in one pass.
+
+## Plan attention across the whole lesson
+
+Use the rough cut to mark the opening, the main turns in the explanation, and the last supported result. For each turn, note its edited time, what the viewer is trying to work out, and the specific word, action, frame, or example that helps them do it. A short excerpt may only demonstrate one step. Set its opening promise to something the excerpt actually delivers.
+
+Choose the simplest visual that supplies the missing information. Hold a stable shot while the viewer reads or follows a live demonstration. Crop when the detail is already on screen but hard to find. Use an illustration when the relationship is invisible. In a voice-led explanation, a concrete example can renew attention without an on-screen question. Include any proposed prompt or comparison label in the existing text approval step.
+
+For example, in a spreadsheet lesson where a total misses the last row, let the viewer inspect the highlighted range before revealing the omitted cell. Later, show the expanded range in the same crop. If the recording ends before recalculation, close on the corrected range. Claim the total changed only when the source shows the new value. The same reasoning applies to a change in code, a setting, or a physical demonstration.
+
+Use the confirmed art direction consistently across the episode. Give recurring visual cues stable meanings, such as one border treatment for the detail under inspection. Choose framing, text placement, and motion around the source so important controls and results remain visible. A reference video's framing or rhythm can inform this decision while the creator's own palette, wording, and preferences guide the execution.
 
 ## Build the spoken cut
 
@@ -65,7 +75,9 @@ Match dialogue levels between takes, audition noise treatment, and check peaks a
 
 For multi-layer edits, record source file and in/out, destination in/out, spoken or visible cue, picture treatment, overlay text and audio decision in a working timeline or cut list. Derive times from inspected footage. Recalculate destination times after trims. Use the available editor or FFmpeg filters to implement the decisions in the requested output. Check the local renderer's supported codecs, text shaping and filters. Where its text rendering fails, render a verified transparent Arabic graphic for the overlay.
 
-Review the exported opening, a speech join, a cue and its reveal, and the ending. Check that speech matches the action after the last trim, that cuts leave complete words, and that text stays readable at the intended size. Inspect streams and duration with ffprobe or the available decoder. A successful decode verifies the file; playback is needed to judge the timing. Report any material review limit.
+Review the exported opening, a speech join, a cue and its reveal, and the ending. Inspect the longest stretch after the opening where the presentation stays similar. Identify what the viewer can learn, read, or watch during it. Keep productive holds. Trim repetition or bring forward the relevant demonstration if the explanation has moved on while the picture has stayed behind. Repeat this check in later sections of a long edit. Let changes in the lesson set the spacing of edits.
+
+Check that each editorial question gets a supported answer, speech matches the action after the last trim, cuts leave complete words, and text stays readable at the intended size. Inspect streams and duration with ffprobe or the available decoder. A successful decode verifies the file; playback is needed to judge the timing. Report any material review limit.
 
 ## Research basis
 
