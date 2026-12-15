@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemy YouTube Long Form · Studio 2.1"
+  short_description: "مونتاج طويل بتزامن الكاميرا والجرافيكس والمؤثرات الصوتية"
+  default_prompt: "استخدم $gemy-youtube-long-form-maker لإنتاج فيديو يوتيوب طويل من تسجيلي والمواد المرفقة مع ترجمة عربية وفصول مناسبة."
